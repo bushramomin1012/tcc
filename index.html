@@ -1,0 +1,460 @@
+
+        /* Cards grid - maintains exact spacing from original */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+            margin-bottom: 56px;
+        }
+
+        /* Card styling - exact match to original bordered design */
+        .implementation-card {
+            background: #ffffff;
+            border: 2px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 28px 32px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .implementation-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-color: #cbd5e0;
+        }
+
+        /* Card header - matches original layout */
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 18px;
+        }
+
+        .card-title-section {
+            flex: 1;
+            padding-right: 16px;
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #1a202c;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .card-meta {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 6px;
+        }
+
+        .meta-badge {
+            font-size: 0.8125rem;
+            color: #4a5568;
+            background: #f7fafc;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-weight: 500;
+        }
+
+        /* Right-aligned badge - exact match to original style */
+        .focus-badge {
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.8125rem;
+            font-weight: 600;
+            white-space: nowrap;
+            align-self: flex-start;
+        }
+
+        .focus-badge.technical {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: #ffffff;
+        }
+
+        .focus-badge.schema {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            color: #ffffff;
+        }
+
+        .focus-badge.onpage {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            color: #ffffff;
+        }
+
+        .focus-badge.console {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            color: #ffffff;
+        }
+
+        /* Card content sections */
+        .card-content {
+            margin-bottom: 16px;
+        }
+
+        .content-label {
+            font-weight: 700;
+            color: #1a202c;
+            margin-bottom: 6px;
+            font-size: 0.9375rem;
+        }
+
+        .content-text {
+            color: #4a5568;
+            font-size: 0.9375rem;
+            line-height: 1.65;
+        }
+
+        /* Work performed list */
+        .work-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .work-list li {
+            padding-left: 22px;
+            position: relative;
+            margin-bottom: 7px;
+            color: #4a5568;
+            font-size: 0.9375rem;
+            line-height: 1.6;
+        }
+
+        .work-list li:before {
+            content: "•";
+            position: absolute;
+            left: 8px;
+            color: #10b981;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .work-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* SEO Intent box - subtle highlight */
+        .seo-intent-box {
+            background: #f7fafc;
+            border-left: 3px solid #667eea;
+            padding: 12px 14px;
+            font-style: italic;
+            color: #4a5568;
+            font-size: 0.875rem;
+            border-radius: 4px;
+            line-height: 1.6;
+        }
+
+        /* Metrics strip - horizontal stat display */
+        .metrics-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 36px 40px;
+            border-radius: 16px;
+            margin-top: 48px;
+        }
+
+        .metric-item {
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .metric-number {
+            font-size: 1.75rem;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .metric-label {
+            font-size: 0.9375rem;
+            opacity: 0.95;
+            line-height: 1.4;
+        }
+
+        /* Homepage suggestions box */
+        .homepage-suggestions {
+            max-width: 900px;
+            margin: 64px auto 0;
+            padding: 32px 36px;
+            background: #fffbeb;
+            border: 2px solid #fcd34d;
+            border-radius: 12px;
+        }
+
+        .suggestions-title {
+            font-size: 1.375rem;
+            font-weight: 700;
+            color: #92400e;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .suggestion-item {
+            padding: 14px 0;
+            border-bottom: 1px solid #fde68a;
+            color: #78350f;
+        }
+
+        .suggestion-item:last-child {
+            border-bottom: none;
+        }
+
+        .suggestion-label {
+            font-weight: 600;
+            color: #92400e;
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9375rem;
+        }
+
+        .suggestion-old {
+            text-decoration: line-through;
+            opacity: 0.6;
+            margin-right: 10px;
+            font-size: 0.9375rem;
+        }
+
+        .suggestion-new {
+            font-weight: 600;
+            color: #92400e;
+            font-size: 0.9375rem;
+        }
+
+        .suggestion-action {
+            color: #78350f;
+            font-size: 0.9375rem;
+            line-height: 1.6;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 1024px) {
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 1.875rem;
+            }
+
+            .seo-experience-section {
+                padding: 60px 20px;
+            }
+
+            .implementation-card {
+                padding: 24px;
+            }
+
+            .card-header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .focus-badge {
+                align-self: flex-start;
+            }
+
+            .metrics-strip {
+                grid-template-columns: repeat(2, 1fr);
+                padding: 28px 24px;
+                gap: 20px;
+            }
+
+            .metric-number {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="seo-experience-section">
+        <!-- Section Header -->
+        <div class="section-header">
+            <h2 class="section-title">SEO Implementation Experience</h2>
+            <p class="section-subtitle">
+                Hands-on technical SEO execution across 50+ websites. Contributed to search visibility improvements 
+                through structured optimization, schema implementation, and meticulous Search Console analysis 
+                for diverse digital properties.
+            </p>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="cards-grid">
+            <!-- Card 1: L4RG -->
+            <div class="implementation-card">
+                <div class="card-header">
+                    <div class="card-title-section">
+                        <h3 class="card-title">L4RG – Digital Services Platform</h3>
+                        <div class="card-meta">
+                            <span class="meta-badge">Industry: Digital Services</span>
+                        </div>
+                    </div>
+                    <span class="focus-badge technical">Technical SEO</span>
+                </div>
+
+                <div class="card-content">
+                    <div class="content-label">Challenge:</div>
+                    <p class="content-text">
+                        New service platform required comprehensive technical SEO foundation and optimized content structure for Answer Engine visibility.
+                    </p>
+                </div>
+
+                <div class="card-content">
+                    <div class="content-label">Work Performed:</div>
+                    <ul class="work-list">
+                        <li>Conducted full technical SEO audit identifying crawlability and indexing issues</li>
+                        <li>Implemented structured metadata and Open Graph optimization</li>
+                        <li>Optimized content for Answer Engine Optimization (AEO) with featured snippet targeting</li>
+                        <li>Set up Google Search Console and submitted XML sitemaps</li>
+                        <li>Created SEO-friendly URL structure for service pages</li>
+                    </ul>
+                </div>
+
+                <div class="card-content">
+                    <div class="seo-intent-box">
+                        SEO Intent: Establish strong technical foundation for organic discoverability and position services for voice search and AI-powered answer engines.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: L4RG.us -->
+            <div class="implementation-card">
+                <div class="card-header">
+                    <div class="card-title-section">
+                        <h3 class="card-title">L4RG.us – Digital Services (US Market)</h3>
+                        <div class="card-meta">
+                            <span class="meta-badge">Industry: Digital Services</span>
+                        </div>
+                    </div>
+                    <span class="focus-badge onpage">On-Page Optimization</span>
+                </div>
+
+                <div class="card-content">
+                    <div class="content-label">Challenge:</div>
+                    <p class="content-text">
+                        US market expansion required localized metadata optimization and enhanced technical structure for competitive US search landscape.
+                    </p>
+                </div>
+
+                <div class="card-content">
+                    <div class="content-label">Work Performed:</div>
+                    <ul class="work-list">
+                        <li>Optimized title tags and meta descriptions with US-targeted keywords</li>
+                        <li>Implemented hreflang tags for proper international targeting</li>
+                        <li>Enhanced internal linking architecture for better crawl efficiency</li>
+                        <li>Optimized header tag hierarchy (H1-H6) across all pages</li>
+                        <li>Configured canonical tags to prevent duplicate content issues</li>
+                    </ul>
+                </div>
+
+                <div class="card-content">
+                    <div class="seo-intent-box">
+                        SEO Intent: Optimize technical metadata structure for US market penetration while maintaining proper international SEO configuration.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Sureshdas.in -->
+            <div class="implementation-card">
+                <div class="card-header">
+                    <div class="card-title-section">
+                        <h3 class="card-title">Sureshdas.in – Cloud & Technical Support</h3>
+                        <div class="card-meta">
+                            <span class="meta-badge">Industry: Cloud Services</span>
+                        </div>
+                    </div>
+                    <span class="focus-badge console">Search Console</span>
+                </div>
+
+                <div class="card-content">
+                    <div class="content-label">Challenge:</div>
+                    <p class="content-text">
+                        Technical website needed systematic Search Console monitoring and query-based optimization to improve search performance.
+                    </p>
+                </div>
+
+                <div class="card-content">
+                    <div class="content-label">Work Performed:</div>
+                    <ul class="work-list">
+                        <li>Analyzed Search Console data to identify high-impression, low-CTR queries</li>
+                        <li>Optimized content based on search query analysis and user intent</li>
+                        <li>Resolved indexing errors and crawl issues flagged in Search Console</li>
+                        <li>Implemented FAQ Schema markup for technical support queries</li>
+                        <li>Monitored Core Web Vitals and addressed performance issues</li>
+                    </ul>
+                </div>
+
+                <div class="card-content">
+                    <div class="seo-intent-box">
+                        SEO Intent: Leverage Search Console insights to optimize content alignment with actual user search behavior and improve click-through rates.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Loft Insulation Services UK -->
+            <div class="implementation-card">
+                <div class="card-header">
+                    <div class="card-title-section">
+                        <h3 class="card-title">Loft Insulation Services UK</h3>
+                        <div class="card-meta">
+                            <span class="meta-badge">Industry: Home Services</span>
+                        </div>
+                    </div>
+                    <span class="focus-badge schema">Schema Implementation</span>
+                </div>
+
+                <div class="card-content">
+                    <div class="content-label">Challenge:</div>
+                    <p class="content-text">
+                        Local service business needed structured data implementation and on-page optimization to generate qualified leads through organic search.
+                    </p>
+                </div>
+
+                <div class="card-content">
+                    <div class="content-label">Work Performed:</div>
+                    <ul class="work-list">
+                        <li>Implemented LocalBusiness Schema with service area markup</li>
+                        <li>Added Service Schema for individual loft insulation service pages</li>
+                        <li>Optimized location pages with NAP consistency and local keywords</li>
+                        <li>Created FAQ Schema for common customer questions</li>
+                        <li>Contributed to lead generation through improved local search visibility</li>
+                    </ul>
+                </div>
+
+                <div class="card-content">
+                    <div class="seo-intent-box">
+                        SEO Intent: Enable local search visibility through structured data and support lead generation pipeline for service-based business.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Metrics Strip -->
+        <div class="metrics-strip">
+            <div class="metric-item">
+                <span class="metric-number">50+</span>
+                <span class="metric-label">Websites Worked On</span>
+            </div>
+            <div class="metric-item">
+                <span class="metric-number">Technical</span>
+                <span class="metric-label">SEO Exposure</span>
+            </div>
+            <div class="metric-item">
+                <span class="metric-number">Structured</span>
+                <span class="metric-label">Data Implementations</span>
+            </div>
+            <div class="metric-item">
+                <span class="metric-number">Multi-Industry</span>
+                <span class="metric-label">Experience</span>
+            </div>
+        </div>
